@@ -43,5 +43,5 @@ kubectl apply -k .
 git checkout -- kustomization.yml
 cd ..
 
-kubectl rollout status deployment/lilsecret-deployment -n "$NAMESPACE" --timeout=180s
+kubectl rollout status statefulset/lilsecret -n "$NAMESPACE" --timeout=180s
 echo "Deployed lilsecret at $SHA"
